@@ -1,6 +1,6 @@
 # code-factory
 
-A LangGraph-based harness that runs coding agents (Claude and Codex) in isolated sandbox containers. It takes a task from a GitHub issue through plan, code, test, review and a pull request, and records every step in a Postgres event store that a CLI, an HTTP API and a future dashboard can read. It runs with docker compose locally and deploys unchanged to a cloud VM.
+A self-hosted team of coding agents: define roles once, hire agents from them into each project. Each agent has a name, a role and a switchable model (Claude or Codex, via subscription or API key), takes tasks from a built-in board synced with GitHub issues, and works in its own persistent workspace, in a hardened container that stays warm while it has work and stops when idle, through plan, code, test, review and a pull request. Built in TypeScript with a Next.js dashboard; runs with docker compose locally and deploys to a cloud VM.
 
 **Status: early development.** See [docs/plan.md](docs/plan.md) for the design and milestones.
 
